@@ -1,14 +1,17 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-fun main() {
-    val name = "Kotlin"
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    println("Hello, " + name + "!")
+import java.io.File
 
-    for (i in 1..5) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        println("i = $i")
-    }
+fun main(){
+    val file = File("C:\\Users\\10230291\\Desktop\\lotsofwords.txt")
+    val text = TextAnalyzer(file)
 }
+
+// TODO: Напишите класс TextAnalyzer который:
+// 1. Читает текстовый файл
+// 2. Считает общее количество слов
+// 3. Находит количество уникальных слов
+// 4. Определяет самое частое слово
+// 5. Вычисляет среднюю длину слова
+// Подсказки:
+// - Используйте split("\\s+".toRegex()) для разделения на слова
+// - Используйте groupingBy { it }.eachCount() для подсчета частот
+// - Помните о приведении к нижнему регистру (lowercase())
